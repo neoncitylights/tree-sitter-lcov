@@ -1,0 +1,44 @@
+========================================
+Function records (FNL, FNA, FN, FNF, FNH)
+========================================
+
+TN:test
+SF:a.cpp
+FN:1,2,foo
+FN:1,2,bar
+FN:3,3,baz
+FN:11,11,onlyA
+FNF:4
+FNH:3
+end_of_record
+----
+
+(source_file
+	(coverage_section
+		(test_name_record
+			test_name: (string))
+		(source_file_record
+			source_file: (string))
+		(function_name_record
+			line_start: (integer)
+			line_end: (integer)
+			function_name: (string))
+		(function_name_record
+			line_start: (integer)
+			line_end: (integer)
+			function_name: (string))
+		(function_name_record
+			line_start: (integer)
+			line_end: (integer)
+			function_name: (string))
+		(function_name_record
+			line_start: (integer)
+			line_end: (integer)
+			function_name: (string))
+		(functions_found_record
+			found: (integer))
+		(functions_hit_record
+			hit: (integer))
+		(end_of_record_record)
+	)
+)

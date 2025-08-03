@@ -1,0 +1,705 @@
+[
+  {
+    "type": "coverage_record",
+    "named": true,
+    "subtypes": [
+      {
+        "type": "branch_data_record",
+        "named": true
+      },
+      {
+        "type": "branches_found_record",
+        "named": true
+      },
+      {
+        "type": "branches_hit_record",
+        "named": true
+      },
+      {
+        "type": "function_alias_record",
+        "named": true
+      },
+      {
+        "type": "function_data_record",
+        "named": true
+      },
+      {
+        "type": "function_line_record",
+        "named": true
+      },
+      {
+        "type": "function_name_record",
+        "named": true
+      },
+      {
+        "type": "functions_found_record",
+        "named": true
+      },
+      {
+        "type": "functions_hit_record",
+        "named": true
+      },
+      {
+        "type": "line_data_record",
+        "named": true
+      },
+      {
+        "type": "lines_found_record",
+        "named": true
+      },
+      {
+        "type": "lines_hit_record",
+        "named": true
+      },
+      {
+        "type": "mcdc_record",
+        "named": true
+      },
+      {
+        "type": "mr_found_record",
+        "named": true
+      },
+      {
+        "type": "mr_hit_record",
+        "named": true
+      }
+    ]
+  },
+  {
+    "type": "branch_data_record",
+    "named": true,
+    "fields": {
+      "block": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "integer",
+            "named": true
+          }
+        ]
+      },
+      "branch": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "integer",
+            "named": true
+          }
+        ]
+      },
+      "exception": {
+        "multiple": false,
+        "required": false,
+        "types": [
+          {
+            "type": "exception",
+            "named": true
+          }
+        ]
+      },
+      "line": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "integer",
+            "named": true
+          }
+        ]
+      },
+      "taken": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "-",
+            "named": false
+          },
+          {
+            "type": "integer",
+            "named": true
+          }
+        ]
+      }
+    }
+  },
+  {
+    "type": "branches_found_record",
+    "named": true,
+    "fields": {
+      "found": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "integer",
+            "named": true
+          }
+        ]
+      }
+    }
+  },
+  {
+    "type": "branches_hit_record",
+    "named": true,
+    "fields": {
+      "found": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "integer",
+            "named": true
+          }
+        ]
+      }
+    }
+  },
+  {
+    "type": "coverage_section",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "coverage_record",
+          "named": true
+        },
+        {
+          "type": "end_of_record_record",
+          "named": true
+        },
+        {
+          "type": "source_file_record",
+          "named": true
+        },
+        {
+          "type": "test_name_record",
+          "named": true
+        },
+        {
+          "type": "version_record",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "function_alias_record",
+    "named": true,
+    "fields": {
+      "alias": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "string",
+            "named": true
+          }
+        ]
+      },
+      "execution_count": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "integer",
+            "named": true
+          }
+        ]
+      },
+      "index": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "integer",
+            "named": true
+          }
+        ]
+      }
+    }
+  },
+  {
+    "type": "function_data_record",
+    "named": true,
+    "fields": {
+      "execution_count": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "integer",
+            "named": true
+          }
+        ]
+      },
+      "function_name": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "string",
+            "named": true
+          }
+        ]
+      }
+    }
+  },
+  {
+    "type": "function_line_record",
+    "named": true,
+    "fields": {
+      "index": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "integer",
+            "named": true
+          }
+        ]
+      },
+      "line_end": {
+        "multiple": false,
+        "required": false,
+        "types": [
+          {
+            "type": "integer",
+            "named": true
+          }
+        ]
+      },
+      "line_start": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "integer",
+            "named": true
+          }
+        ]
+      }
+    }
+  },
+  {
+    "type": "function_name_record",
+    "named": true,
+    "fields": {
+      "function_name": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "string",
+            "named": true
+          }
+        ]
+      },
+      "line_end": {
+        "multiple": false,
+        "required": false,
+        "types": [
+          {
+            "type": "integer",
+            "named": true
+          }
+        ]
+      },
+      "line_start": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "integer",
+            "named": true
+          }
+        ]
+      }
+    }
+  },
+  {
+    "type": "functions_found_record",
+    "named": true,
+    "fields": {
+      "found": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "integer",
+            "named": true
+          }
+        ]
+      }
+    }
+  },
+  {
+    "type": "functions_hit_record",
+    "named": true,
+    "fields": {
+      "hit": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "integer",
+            "named": true
+          }
+        ]
+      }
+    }
+  },
+  {
+    "type": "line_data_record",
+    "named": true,
+    "fields": {
+      "checksum": {
+        "multiple": false,
+        "required": false,
+        "types": [
+          {
+            "type": "string",
+            "named": true
+          }
+        ]
+      },
+      "count": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "integer",
+            "named": true
+          }
+        ]
+      },
+      "line": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "integer",
+            "named": true
+          }
+        ]
+      }
+    }
+  },
+  {
+    "type": "lines_found_record",
+    "named": true,
+    "fields": {
+      "found": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "integer",
+            "named": true
+          }
+        ]
+      }
+    }
+  },
+  {
+    "type": "lines_hit_record",
+    "named": true,
+    "fields": {
+      "hit": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "integer",
+            "named": true
+          }
+        ]
+      }
+    }
+  },
+  {
+    "type": "mcdc_record",
+    "named": true,
+    "fields": {
+      "expression": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "string",
+            "named": true
+          }
+        ]
+      },
+      "group_size": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "integer",
+            "named": true
+          }
+        ]
+      },
+      "index": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "integer",
+            "named": true
+          }
+        ]
+      },
+      "line_number": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "integer",
+            "named": true
+          }
+        ]
+      },
+      "sense": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "sense",
+            "named": true
+          }
+        ]
+      },
+      "taken": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "integer",
+            "named": true
+          }
+        ]
+      }
+    }
+  },
+  {
+    "type": "mr_found_record",
+    "named": true,
+    "fields": {
+      "found": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "integer",
+            "named": true
+          }
+        ]
+      }
+    }
+  },
+  {
+    "type": "mr_hit_record",
+    "named": true,
+    "fields": {
+      "hit": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "integer",
+            "named": true
+          }
+        ]
+      }
+    }
+  },
+  {
+    "type": "sense",
+    "named": true,
+    "fields": {}
+  },
+  {
+    "type": "source_file",
+    "named": true,
+    "root": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "coverage_section",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "source_file_record",
+    "named": true,
+    "fields": {
+      "source_file": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "string",
+            "named": true
+          }
+        ]
+      }
+    }
+  },
+  {
+    "type": "test_name_record",
+    "named": true,
+    "fields": {
+      "test_name": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "string",
+            "named": true
+          }
+        ]
+      }
+    }
+  },
+  {
+    "type": "version_record",
+    "named": true,
+    "fields": {
+      "version_id": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "string",
+            "named": true
+          }
+        ]
+      }
+    }
+  },
+  {
+    "type": ",",
+    "named": false
+  },
+  {
+    "type": "-",
+    "named": false
+  },
+  {
+    "type": ":",
+    "named": false
+  },
+  {
+    "type": "BRDA",
+    "named": false
+  },
+  {
+    "type": "BRF",
+    "named": false
+  },
+  {
+    "type": "BRH",
+    "named": false
+  },
+  {
+    "type": "DA",
+    "named": false
+  },
+  {
+    "type": "FN",
+    "named": false
+  },
+  {
+    "type": "FNA",
+    "named": false
+  },
+  {
+    "type": "FNDA",
+    "named": false
+  },
+  {
+    "type": "FNF",
+    "named": false
+  },
+  {
+    "type": "FNH",
+    "named": false
+  },
+  {
+    "type": "FNL",
+    "named": false
+  },
+  {
+    "type": "LF",
+    "named": false
+  },
+  {
+    "type": "LH",
+    "named": false
+  },
+  {
+    "type": "MCDC",
+    "named": false
+  },
+  {
+    "type": "MRF",
+    "named": false
+  },
+  {
+    "type": "MRH",
+    "named": false
+  },
+  {
+    "type": "SF",
+    "named": false
+  },
+  {
+    "type": "TN",
+    "named": false
+  },
+  {
+    "type": "VER",
+    "named": false
+  },
+  {
+    "type": "comment",
+    "named": true,
+    "extra": true
+  },
+  {
+    "type": "end_of_record_record",
+    "named": true
+  },
+  {
+    "type": "exception",
+    "named": true
+  },
+  {
+    "type": "f",
+    "named": false
+  },
+  {
+    "type": "integer",
+    "named": true
+  },
+  {
+    "type": "string",
+    "named": true
+  },
+  {
+    "type": "t",
+    "named": false
+  }
+]

@@ -1,0 +1,40 @@
+{
+  "$schema": "https://tree-sitter.github.io/tree-sitter/assets/schemas/config.schema.json",
+  "grammars": [
+    {
+      "name": "lcov",
+      "camelcase": "Lcov",
+      "title": "lcov",
+      "scope": "source.lcov",
+      "file-types": [
+        "lcov"
+      ],
+      "injection-regex": "^lcov$",
+      "class-name": "TreeSitterLcov"
+    }
+  ],
+  "metadata": {
+    "version": "0.1.0",
+    "license": "MIT",
+    "description": "lcov grammar for tree-sitter",
+    "authors": [
+      {
+        "name": "Samantha Nguyen",
+        "email": "contact@samanthanguyen.me",
+        "url": "https://samanthanguyen.me/"
+      }
+    ],
+    "links": {
+      "repository": "https://github.com/neoncitylights"
+    }
+  },
+  "bindings": {
+    "c": true,
+    "go": true,
+    "node": true,
+    "python": true,
+    "rust": true,
+    "swift": true,
+    "zig": false
+  }
+}
